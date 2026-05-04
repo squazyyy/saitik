@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store - Главная</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html" class="logo">FASHION STORE</a>
+      <nav class="nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <button class="icon-btn" onclick="window.location.href='cart.html'">
+          🛒
+          <span id="cart-count" class="cart-badge">3</span>
+        </button>
+        <button class="icon-btn" onclick="checkLogin()">
+          👤
+        </button>
+        <button class="icon-btn" onclick="logout()" id="logout-btn" style="display: none;">
+          🚪
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1200" alt="Hero" class="hero-image">
+    <div class="hero-content">
+      <div>
+        <h1 class="hero-title">НОВАЯ КОЛЛЕКЦИЯ</h1>
+        <p class="hero-subtitle">Весна-Лето 2026</p>
+        <a href="catalog.html" class="btn btn-primary">
+          Смотреть коллекцию →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <div class="container">
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">Категории</h2>
+        <a href="catalog.html">Посмотреть все →</a>
+      </div>
+      <div class="grid grid-4">
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&q=80" alt="Женская одежда">
+          <div class="category-overlay">
+            <h3 class="category-name">Женская одежда</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=400&q=80" alt="Мужская одежда">
+          <div class="category-overlay">
+            <h3 class="category-name">Мужская одежда</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&q=80" alt="Аксессуары">
+          <div class="category-overlay">
+            <h3 class="category-name">Аксессуары</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&q=80" alt="Обувь">
+          <div class="category-overlay">
+            <h3 class="category-name">Обувь</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=80" alt="Спортивная одежда">
+          <div class="category-overlay">
+            <h3 class="category-name">Спортивная одежда</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&q=80" alt="Верхняя одежда">
+          <div class="category-overlay">
+            <h3 class="category-name">Верхняя одежда</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Сумки">
+          <div class="category-overlay">
+            <h3 class="category-name">Сумки</h3>
+          </div>
+        </a>
+        <a href="catalog.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&q=80" alt="Украшения">
+          <div class="category-overlay">
+            <h3 class="category-name">Украшения</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+      <h2 class="section-title">Популярные товары</h2>
+      <div class="grid grid-4">
+        <a href="product.html" class="product-card">
+          <div class="product-image-container">
+            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400" alt="Летнее платье" class="product-image">
+            <button class="favorite-btn">❤️</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Платья</p>
+            <h3 class="product-name">Летнее платье</h3>
+            <p class="product-price">4 500 ₽</p>
+          </div>
+        </a>
+        <a href="product.html" class="product-card">
+          <div class="product-image-container">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400" alt="Классическая рубашка" class="product-image">
+            <button class="favorite-btn">❤️</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Рубашки</p>
+            <h3 class="product-name">Классическая рубашка</h3>
+            <p class="product-price">4 990 ₽</p>
+          </div>
+        </a>
+        <a href="product.html" class="product-card">
+          <div class="product-image-container">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400" alt="Джинсовая куртка" class="product-image">
+            <button class="favorite-btn">❤️</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Верхняя одежда</p>
+            <h3 class="product-name">Джинсовая куртка</h3>
+            <p class="product-price">8 990 ₽</p>
+          </div>
+        </a>
+        <a href="product.html" class="product-card">
+          <div class="product-image-container">
+            <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400" alt="Вязаный свитер" class="product-image">
+            <button class="favorite-btn">❤️</button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Свитеры</p>
+            <h3 class="product-name">Вязаный свитер</h3>
+            <p class="product-price">6 200 ₽</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-text">FASHION STORE © 2026</p>
+    <p class="footer-subtext">Интернет-магазин модной одежды</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

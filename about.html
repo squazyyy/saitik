@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store - О нас</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html" class="logo">FASHION STORE</a>
+      <nav class="nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <button class="icon-btn" onclick="window.location.href='cart.html'">
+          🛒
+          <span id="cart-count" class="cart-badge">3</span>
+        </button>
+        <button class="icon-btn" onclick="checkLogin()">
+          👤
+        </button>
+        <button class="icon-btn" onclick="logout()" id="logout-btn" style="display: none;">
+          🚪
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="about-hero">
+    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80" alt="About us" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.4;">
+    <div class="hero-content">
+      <div>
+        <h1 class="hero-title" style="font-size: 3rem;">О НАС</h1>
+        <p class="hero-subtitle">Fashion Store - ваш стиль, наша страсть</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <!-- Main Content -->
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-bottom: 4rem;">
+      <div>
+        <h2 style="font-size: 1.875rem; margin-bottom: 1.5rem;">Наша история</h2>
+        <p style="color: #374151; line-height: 1.6; margin-bottom: 1.5rem;">
+          Fashion Store был основан в 2020 году с целью сделать модную одежду доступной для каждого.
+          Мы верим, что стиль — это не просто одежда, это способ самовыражения и уверенности в себе.
+        </p>
+        <p style="color: #374151; line-height: 1.6; margin-bottom: 1.5rem;">
+          За годы работы мы выросли от небольшого магазина до крупной сети, но наши ценности остались
+          неизменными: качество, доступность и индивидуальный подход к каждому клиенту.
+        </p>
+        <p style="color: #374151; line-height: 1.6;">
+          Сегодня мы предлагаем широкий ассортимент одежды для мужчин и женщин, аксессуаров и обуви
+          от лучших мировых и локальных брендов.
+        </p>
+      </div>
+      <div style="border-radius: 0.5rem; overflow: hidden; box-shadow: 0 10px 15px rgba(0,0,0,0.1);">
+        <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=600&q=80" alt="Our store" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+
+    <!-- Values -->
+    <div style="margin-bottom: 4rem;">
+      <h2 style="font-size: 1.875rem; margin-bottom: 2rem; text-align: center;">Наши ценности</h2>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-icon">★</div>
+          <h3 class="value-title">Качество</h3>
+          <p class="value-description">
+            Мы тщательно отбираем каждый товар, гарантируя высочайшее качество материалов и пошива.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">♥</div>
+          <h3 class="value-title">Забота</h3>
+          <p class="value-description">
+            Каждый клиент для нас важен. Мы предлагаем индивидуальный подход и профессиональную консультацию.
+          </p>
+        </div>
+
+        <div class="value-card">
+          <div class="value-icon">↻</div>
+          <h3 class="value-title">Устойчивость</h3>
+          <p class="value-description">
+            Мы заботимся об окружающей среде и поддерживаем экологичное производство.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2 style="font-size: 1.875rem; margin-bottom: 2rem; text-align: center;">Контакты</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4 class="contact-title">Телефон</h4>
+            <p class="contact-text">8 (800) 123-45-67</p>
+            <p class="contact-subtext">Пн-Вс: 9:00 - 21:00</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4 class="contact-title">Email</h4>
+            <p class="contact-text">info@fashionstore.ru</p>
+            <p class="contact-subtext">Ответим в течение 24 часов</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4 class="contact-title">Адрес</h4>
+            <p class="contact-text">г. Москва, ул. Примерная, д. 1</p>
+            <p class="contact-subtext">ТЦ "Модный", 2 этаж</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-text">FASHION STORE © 2026</p>
+    <p class="footer-subtext">Интернет-магазин модной одежды</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

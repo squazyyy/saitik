@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store - Корзина</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html" class="logo">FASHION STORE</a>
+      <nav class="nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <button class="icon-btn" onclick="window.location.href='cart.html'">
+          🛒
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+        <button class="icon-btn" onclick="checkLogin()">
+          👤
+        </button>
+        <button class="icon-btn" onclick="logout()" id="logout-btn" style="display: none;">
+          🚪
+        </button>        
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1 style="font-size: 2.25rem; margin-bottom: 1.5rem;">Корзина</h1>
+
+    <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem;">
+
+      <!-- Cart Items -->
+      <div id="cart-items"></div>
+
+      <!-- Order Summary -->
+      <div>
+        <div class="order-summary">
+          <h2 class="summary-title">Итого</h2>
+
+          <div class="summary-row">
+            <span>Сумма товаров</span>
+            <span id="subtotal">0 ₽</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Доставка</span>
+            <span id="shipping">500 ₽</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Скидка</span>
+            <span style="color: #10b981;">0 ₽</span>
+          </div>
+
+          <div class="summary-divider"></div>
+
+          <div class="summary-total">
+            <span>Итого</span>
+            <span id="total">0 ₽</span>
+          </div>
+
+          <button class="btn btn-black full-width" onclick="checkout()" id="checkout-btn">
+            Оформить заказ
+          </button>
+
+          <a href="catalog.html" class="btn btn-outline full-width" style="margin-top: 0.75rem; justify-content: center;">
+            ← Продолжить покупки
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-text">FASHION STORE © 2026</p>
+    <p class="footer-subtext">Интернет-магазин модной одежды</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

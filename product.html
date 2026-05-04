@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store - Товар</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html" class="logo">FASHION STORE</a>
+      <nav class="nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <button class="icon-btn" onclick="window.location.href='cart.html'">
+          🛒
+          <span id="cart-count" class="cart-badge">3</span>
+        </button>
+        <button class="icon-btn" onclick="checkLogin()">
+          👤
+        </button>
+        <button class="icon-btn" onclick="logout()" id="logout-btn" style="display: none;">
+          🚪
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Главная</a>
+      <span>›</span>
+      <a href="catalog.html">Каталог</a>
+      <span>›</span>
+      <span class="breadcrumb-product-name" style="color: black;">Товар</span>
+    </div>
+
+    <div class="product-detail">
+      <div class="product-gallery">
+        <div class="main-image">
+          <img id="main-image" src="" alt="Product">
+        </div>
+      </div>
+
+      <div class="product-detail-info">
+        <h1 class="product-title">Название товара</h1>
+        <p class="product-sku">Артикул: FS-000</p>
+
+        <div class="product-price-large">0 ₽</div>
+
+        <div class="rating">
+          <div class="stars">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star empty">★</span>
+          </div>
+          <span class="reviews-count">(127 отзывов)</span>
+        </div>
+
+        <p class="product-description">
+          Описание товара
+        </p>
+
+        <div class="option-group">
+          <label class="option-label">Количество</label>
+          <div class="quantity-control">
+            <button class="quantity-btn" onclick="changeQuantity(-1)">−</button>
+            <span class="quantity-value" id="quantity">1</span>
+            <button class="quantity-btn" onclick="changeQuantity(1)">+</button>
+          </div>
+        </div>
+
+        <div class="product-actions">
+          <button class="btn btn-black full-width" onclick="addToCart()">
+            🛒 Добавить в корзину
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-tabs">
+      <div class="tabs-header">
+        <button class="tab-btn active">Описание</button>
+      </div>
+
+      <div id="description" class="tab-content">
+        <p class="product-description-full">Описание товара</p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p class="footer-text">FASHION STORE © 2026</p> 
+    <p class="footer-subtext">Интернет-магазин модной одежды</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

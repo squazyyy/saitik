@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Store - Каталог</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <a href="index.html" class="logo">FASHION STORE</a>
+      <nav class="nav">
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">О нас</a>
+        <button class="icon-btn" onclick="window.location.href='cart.html'">
+          🛒
+          <span id="cart-count" class="cart-badge">0</span>
+        </button>
+        <button class="icon-btn" onclick="checkLogin()">👤</button>
+        <button class="icon-btn" onclick="logout()" id="logout-btn" style="display: none;">
+          🚪
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <h1 style="font-size: 2.25rem; margin-bottom: 1.5rem;">Каталог товаров</h1>
+
+    <div class="search-container">
+      <div class="search-box">
+        <span>🔍</span>
+        <input id="productSearch" type="text" placeholder="Поиск товаров по названию или описанию...">
+      </div>
+
+      <select id="productSort" class="sort-box">
+        <option value="new">Сначала новые</option>
+        <option value="old">Сначала старые</option>
+        <option value="price_asc">Цена: по возрастанию</option>
+        <option value="price_desc">Цена: по убыванию</option>
+        <option value="name_asc">Название: А-Я</option>
+        <option value="name_desc">Название: Я-А</option>
+      </select>
+    </div>
+
+    <div id="productsGrid" class="grid grid-4">
+      <p>Загрузка товаров...</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p class="footer-text">FASHION STORE © 2026</p>
+    <p class="footer-subtext">Интернет-магазин модной одежды</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
